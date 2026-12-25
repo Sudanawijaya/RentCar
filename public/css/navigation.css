@@ -1,0 +1,323 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Syncopate:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+:root {
+--primary-color: #f5b754;
+--primary-color-dark: #d6a04a;
+--text-dark: #15191d;
+--text-light: #737373;
+--extra-light: #e5e5e5;
+--white: #ffffff;
+--max-width: 1200px;
+--header-font: "Syncopate", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+}
+
+.sidebar {
+    position: sticky;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 110px;
+    height: 100vh;
+    padding: 0 1.7rem;
+    color: var(--extra-light);
+    overflow: hidden;
+    transition: all 0.5s linear;
+    background: #133E87;
+}
+
+.sidebar:hover {
+    width: 240px;
+    transition: width 0.5s;
+}
+
+.logo {
+    height: 80px;
+    padding: 16px;
+}
+
+.logo-rentcar {
+    width: 100px;
+    height: 100px;
+}
+
+.menu {
+    height: 88%;
+    position: relative;
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    padding: 1rem;
+    margin: 8px 0;
+    border-radius: 8px;
+    transition: all 0.5s ease-in-out;
+}
+
+.menu li.active {
+    background: rgba(220, 220, 220, 0.8); /* Warna abu-abu semi-transparan */
+    color: var(--extra-light); /* Warna teks tetap terlihat */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Efek bayangan */
+    border-radius: 8px; /* Membuat sudut sedikit melengkung */
+    position: relative; /* Untuk memastikan overlay bekerja */
+    transition: all 0.3s ease; /* Animasi untuk smooth efek */
+}
+
+.menu li.active a {
+    color: #15191d; /* Warna teks tetap terlihat */
+    font-weight: bold; /* Membuat teks lebih menonjol */
+}
+
+.menu li:hover {
+    background: #ffffff9a; /* Efek hover */
+    transition: all 0.3s ease;
+}
+
+
+.menu li a {
+    position: relative; /* Pastikan teks di atas latar belakang */
+    z-index: 1; /* Teks tetap berada di atas */
+}
+
+.menu a {
+    color: var(--extra-light);
+    font-size: 14px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.menu a span {
+    overflow: hidden;
+}
+
+.logo a i {
+    font-size: 1.2rem;
+}
+
+.logout {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* -- Main Body Section -- */
+.main--content {
+    position: relative;
+    background: #ebe9e9;
+    width: 100%;
+    padding: 1rem;
+}
+
+.header--wrapper h6 {
+    color: #133E87;
+    padding-left: 20px;
+}
+
+.header--wrapper img {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.header--wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px 2rem;
+    margin-bottom: 1rem;
+}
+
+.menu li.active::before {
+    content: ""; /* Elemen tambahan untuk efek kotak abu-abu */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(220, 220, 220, 0.8); /* Latar belakang semi-transparan */
+    border-radius: 8px; /* Sama dengan elemen utama */
+    z-index: 0; /* Latar belakang berada di bawah teks */
+}
+.header--title {
+    color: #133E87;
+}
+
+.user--info {
+    display: flex;
+    align-items: center;
+    /* gap: 1rem; */
+}
+
+.search--box {
+    background-color: rgb(237, 237, 237);
+    border-radius: 15px;
+    color: #133E87;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 12px;
+}
+
+.search--box input {
+    background: transparent;
+    padding: 10px;
+}
+
+.search--box i {
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+
+.search--box i:hover {
+    transform: scale(1.2);
+}
+
+
+.logout button {
+    background-color: #9a1717; /* Tetap warna biru */
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+
+.logout button:hover {
+    background-color: #9a1717; /* Warna biru lebih gelap saat hover */
+    transform: scale(1.05); /* Efek memperbesar */
+}
+
+.logout button i {
+    font-size: 18px; /* Ukuran ikon sedikit lebih besar */
+    transition: all 0.3s ease; /* Animasi pada perubahan ikon */
+}
+
+.logout button:hover i {
+    transform: rotate(15deg); /* Memutar ikon sedikit saat hover */
+}
+
+.menu li.logout {
+    background: none; /* Menghapus latar belakang */
+    box-shadow: none; /* Menghapus bayangan */
+    transition: none; /* Tidak ada animasi */
+}
+.menu li.logout:hover {
+    background: none; /* Menghapus efek hover */
+}
+
+.menu .dropdown {
+    position: relative;
+}
+
+.menu .dropdown > a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    cursor: pointer;
+}
+
+.menu .dropdown-menu {
+    display: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background: #1e2837;
+    border-radius: 8px;
+    position: absolute;
+    left: 0; /* Posisi sejajar dengan navigation */
+    top: 100%; /* Tepat di bawah menu utama */
+    z-index: 1000;
+    min-width: 160px; /* Lebar dropdown sejajar dengan menu utama */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    opacity: 0; /* Awalnya tidak terlihat */
+    visibility: hidden;
+    transition: all 0.3s ease; /* Transisi smooth */
+}
+
+.menu .dropdown-menu li {
+    padding: 10px;
+    transition: background 0.3s ease;
+}
+
+.menu .dropdown-menu li a {
+    color: var(--extra-light);
+    text-decoration: none;
+    display: block;
+}
+
+.menu .dropdown-menu li:hover {
+    background: rgba(230, 230, 230, 0.9);
+}
+
+.menu .dropdown:hover .dropdown-menu,
+.menu .dropdown-menu:hover {
+    display: block;
+    opacity: 1; /* Menu terlihat */
+    visibility: visible; /* Menu tetap aktif */
+    animation: fadeIn 0.3s ease; /* Animasi muncul */
+}
+
+.toggle-icon {
+    transition: transform 0.3s ease;
+}
+
+.dropdown:hover .toggle-icon {
+    transform: rotate(180deg);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px); /* Muncul dari atas */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0); /* Stabil di posisinya */
+    }
+}
+
+
+
+/* .menu .dropdown:hover .dropdown-menu,
+.menu .dropdown-menu:hover {
+    display: block;
+    animation: fadeIn 0.3s ease;
+} */
+
+.menu li a:hover {
+    color: #000; /* Ubah warna teks menjadi hitam */
+    font-weight: bold; /* Opsional: Membuat teks terlihat lebih menonjol */
+    transition: color 0.3s ease; /* Efek transisi halus */
+}
+
+
