@@ -28,19 +28,19 @@
                     <a href="#" class="icons"><i class="bx bxl-linkedin"></i></a>
                 </div>
                 <span>Register with E-mail</span>
-                <input type="email" name="email" placeholder="Email" value="{{ old('email') }}" required>
+                <input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" value="{{ old('email') }}" required>
                 <div class="error" id="email-error"></div> <!-- Error message for email -->
 
                 <!-- Name -->
-                <input type="text" name="name" placeholder="Name" value="{{ old('name') }}" required>
+                <input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" value="{{ old('name') }}" required>
                 <div class="error" id="name-error"></div> <!-- Error message for name -->
 
                 <!-- Password -->
-                <input type="password" name="password" placeholder="Password" required>
+                <input type="password" name="password" placeholder="Password" aria-label="Password" autocomplete="new-password" required>
                 <div class="error" id="password-error"></div> <!-- Error message for password -->
 
                 <!-- Confirm Password -->
-                <input type="password" name="password_confirmation" placeholder="Confirm Password" required>
+                <input type="password" name="password_confirmation" placeholder="Confirm Password" aria-label="Confirm Password" autocomplete="new-password" required>
                 <div class="error" id="password_confirmation-error"></div> <!-- Error message for confirm password -->
 
                 <button type="submit">Sign Up</button>
