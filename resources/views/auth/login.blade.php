@@ -28,10 +28,10 @@
                 @endif
 
                 <!-- Email -->
-                <input type="email" name="email" placeholder="Enter Email" value="{{ old('email') }}" required>
+                <input type="email" name="email" placeholder="Enter Email" aria-label="Enter Email" autocomplete="username" value="{{ old('email') }}" required>
                 
                 <!-- Password -->
-                <input type="password" name="password" placeholder="Enter Password" required>
+                <input type="password" name="password" placeholder="Enter Password" aria-label="Enter Password" autocomplete="current-password" required>
                 
 
                 <a href="#">Forgot Password?</a>
