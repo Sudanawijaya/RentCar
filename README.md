@@ -1,3 +1,22 @@
+# RentCar
+
+RentCar adalah aplikasi penyewaan mobil berbasis Laravel 11 dan PHP 8.2 atau lebih baru dalam seri 8.x. Pengguna dapat mendaftar, masuk, dan melihat struk sewa. Dasbor menyediakan halaman untuk mengelola mobil, pengguna, dan penyewaan.
+
+## Navigasi aplikasi
+
+| Halaman | Rute |
+| --- | --- |
+| Masuk dan daftar | `/login`, `/register` |
+| Beranda pengguna | `/mainpage` |
+| Struk sewa | `/struk` |
+| Dasbor | `/dashboard` |
+| Data mobil dan pengguna | `/cars`, `/user` |
+| Daftar penyewaan | `/rentals` |
+
+Lihat [definisi rute](routes/web.php) dan [dependensi PHP](composer.json) untuk detail implementasi.
+
+---
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
